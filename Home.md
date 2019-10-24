@@ -1,4 +1,5 @@
-This repo is the viewer for gltf models loaded and rendered using #graphics-by-opengl [[https://github.com/rsahlin/graphics-by-opengl/wiki/graphics-by-opengl]]
+This repo is the viewer for gltf models loaded and rendered using #graphics-by-opengl  
+[[https://github.com/rsahlin/graphics-by-opengl/wiki/home]]
 
 Rendered image of gltf waterbottle using graphics-by-opengl
 
