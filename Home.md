@@ -1,3 +1,6 @@
+# This project is discontinued in favor of Vulkan engine:  
+# [[https://github.com/rsahlin/varg-engine]]
+
 This repo is the viewer for gltf models loaded and rendered using #graphics-by-opengl  
 [[https://github.com/rsahlin/graphics-by-opengl/wiki/home]]
 
